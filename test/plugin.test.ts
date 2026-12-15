@@ -85,7 +85,7 @@ test('manifest validates with login, reply, thread, deletePassword and files', (
   assert.deepEqual(manifest?.domains, ['meiwasuisan.com'])
   assert.equal(manifest?.login?.[0]?.url, 'https://kote.meiwasuisan.com/login.php')
   assert.equal(manifest?.post?.reply, true)
-  assert.equal(manifest?.post?.thread, true)
+  assert.equal(manifest?.post?.createThread, true)
   assert.equal(manifest?.post?.deletePassword, true)
   assert.equal(manifest?.post?.files?.maxBytes, 8388608)
 })
