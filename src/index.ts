@@ -15,7 +15,7 @@
 import type {
   BoardInfo, BoardRef, FetchResult, MultipartPart, Post, PostContext, PostDraft, PostResult,
   SiteContext, SitePlugin, SiteRef, ThreadDraft, ThreadFetchOptions, ThreadPage, ThreadRef, ThreadRow,
-} from 'siki-site-plugin-sdk'
+} from '@romtenma/siki-site-plugin-sdk'
 
 const NONAME = '名無しさん'
 const DEFAULT_THREAD_LIMIT = 1001
